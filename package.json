@@ -13,6 +13,7 @@
     "react-dom": "^19.2.5"
   },
   "devDependencies": {
+    "miragejs": "^0.1.48",
     "@types/node": "^24.12.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
